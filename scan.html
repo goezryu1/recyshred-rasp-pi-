@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Access QR - RecyShred</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="kiosk-shell page">
+    <section class="kiosk-card">
+      <div class="brand-wrap">
+        <img src="logo.png" class="kiosk-logo" alt="RecyShred Logo">
+        <div class="brand-text">
+          <h1>RecyShred</h1>
+          <p class="tagline">Access your account using your mobile device</p>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="badge">Step 1 of 5</span>
+          <h2>Scan this QR using your phone</h2>
+          <p>
+            Use your mobile device to open the RecyShred website, log in to your
+            account, and prepare for your recycling session.
+          </p>
+        </div>
+
+        <div class="hero-panel">
+          <div class="status-box">
+            <span class="status-dot"></span>
+            <div>
+              <div class="status-text">QR Ready</div>
+              <div class="status-sub">Point your phone camera at the code</div>
+            </div>
+          </div>
+
+          <div class="coin-preview">
+            <p class="preview-label">Website Access</p>
+            <div class="coin-amount" style="font-size:2rem;">OPEN</div>
+            <p class="coin-label">Main RecyShred page</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="steps-section">
+        <div class="steps-header">
+          <h3>Account Access QR</h3>
+          <div class="steps-progress" aria-hidden="true">
+            <span class="progress-dot active"></span>
+            <span class="progress-dot active"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="qr-container" style="margin: 0 auto 1rem;">
+            <img
+              src="qr.png"
+              alt="QR code for RecyShred website"
+              style="width:100%; height:100%; object-fit:contain; border-radius:12px;"
+            />
+          </div>
+          <p class="coin-label" style="text-align:center;">
+            Scan to open the RecyShred website.
+          </p>
+        </div>
+      </section>
+
+      <section class="action-section">
+        <a href="processing.html" class="btn btn-primary btn-large">Continue</a>
+        <a href="index.html" class="btn btn-secondary btn-large">Back</a>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insert Material - RecyShred</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="kiosk-shell page">
+    <section class="kiosk-card">
+      <div class="brand-wrap">
+        <img src="logo.png" class="kiosk-logo" alt="RecyShred Logo">
+        <div class="brand-text">
+          <h1>RecyShred</h1>
+          <p class="tagline">Insert recyclable material properly</p>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="badge">Step 2 of 5</span>
+          <h2>Insert your material</h2>
+          <p>
+            Place the recyclable material inside the machine properly, then
+            press start to begin shredding and detection.
+          </p>
+        </div>
+
+        <div class="hero-panel">
+          <div class="status-box">
+            <span class="status-dot"></span>
+            <div>
+              <div class="status-text">User Verified</div>
+              <div class="status-sub">Ready to receive material</div>
+            </div>
+          </div>
+
+          <div class="coin-preview">
+            <p class="preview-label">Accepted Materials</p>
+            <div class="coin-amount" style="font-size:2rem;">PET</div>
+            <p class="coin-label">Plastic bottles and selected recyclables</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="steps-section">
+        <div class="steps-header">
+          <h3>Machine Input Area</h3>
+          <div class="steps-progress" aria-hidden="true">
+            <span class="progress-dot active"></span>
+            <span class="progress-dot active"></span>
+            <span class="progress-dot active"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="scanner-container">
+            <h3>Insert Here</h3>
+            <p class="tagline">Make sure the material is placed correctly</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="action-section">
+        <button class="btn btn-primary btn-large" id="processBtn" type="button">
+          Start Shredding
+        </button>
+        <a href="scan.html" class="btn btn-secondary btn-large">Back</a>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

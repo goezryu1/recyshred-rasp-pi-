@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RecyShred Kiosk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="kiosk-shell page">
+    <section class="kiosk-card">
+      <div class="brand-wrap">
+        <img src="logo.png" class="kiosk-logo" alt="RecyShred Logo">
+        <div class="brand-text">
+          <h1>RecyShred</h1>
+          <p class="tagline">Smart Recycling Kiosk Interface</p>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="badge">Machine Ready</span>
+          <h2>Recycle smarter. Earn rewards faster.</h2>
+          <p>
+            Scan your QR ID, insert recyclable material, and collect coins
+            from every successful shred.
+          </p>
+        </div>
+
+        <div class="hero-panel">
+          <div class="status-box">
+            <span class="status-dot"></span>
+            <div>
+              <div class="status-text">System Online</div>
+              <div class="status-sub">Ready for the next user</div>
+            </div>
+          </div>
+
+          <div class="coin-preview">
+            <p class="preview-label">Today's Activity</p>
+            <div class="coin-amount">128</div>
+            <p class="coin-label">Items processed</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="steps-section">
+        <div class="steps-header">
+          <h3>How RecyShred Works</h3>
+          <div class="steps-progress" aria-hidden="true">
+            <span class="progress-dot active"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Scan QR</h4>
+              <p>Scan your registered RecyShred QR code to begin.</p>
+            </div>
+            <div class="step-icon">📱</div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Insert Material</h4>
+              <p>Place recyclable material properly into the machine.</p>
+            </div>
+            <div class="step-icon">♻</div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Shred & Detect</h4>
+              <p>The system processes the material and reads the result.</p>
+            </div>
+            <div class="step-icon">⚙</div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Earn Coins</h4>
+              <p>Coins are automatically credited to your account.</p>
+            </div>
+            <div class="step-icon">🪙</div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">5</div>
+            <div class="step-content">
+              <h4>Redeem Rewards</h4>
+              <p>Scan the redeem QR if you want to claim rewards.</p>
+            </div>
+            <div class="step-icon">🎁</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="action-section">
+        <button class="btn btn-primary btn-large" id="startBtn" type="button">
+          Start Recycling
+        </button>
+        <button class="btn btn-secondary btn-large" id="redeemBtn" type="button">
+          Redeem Coins
+        </button>
+      </section>
+    </section>
+  </main>
+
+  <div class="qr-modal" id="qrSection" aria-hidden="true">
+    <div class="qr-card">
+      <div class="qr-header">
+        <h3>Redeem Your Coins</h3>
+        <p>Scan this QR code using your mobile device.</p>
+      </div>
+
+      <div class="qr-container">
+        <div class="qr-placeholder">
+          QR
+          <div class="qr-code-text">redeem page</div>
+        </div>
+      </div>
+
+      <div class="qr-timer">
+        <span>QR expires in 30s</span>
+        <div class="timer-bar">
+          <div class="timer-progress"></div>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" id="closeQrBtn" type="button">
+        Close
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

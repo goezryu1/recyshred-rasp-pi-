@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Processing - RecyShred</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="kiosk-shell page">
+    <section class="kiosk-card">
+      <div class="brand-wrap">
+        <img src="logo.png" class="kiosk-logo" alt="RecyShred Logo">
+        <div class="brand-text">
+          <h1>RecyShred</h1>
+          <p class="tagline">Please wait while the machine is processing</p>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="badge">Step 3 of 5</span>
+          <h2>Processing your recyclable material</h2>
+          <p id="statusText">
+            The system is currently shredding, detecting, and computing the
+            equivalent coin reward.
+          </p>
+        </div>
+
+        <div class="hero-panel">
+          <div class="status-box">
+            <span class="status-dot"></span>
+            <div>
+              <div class="status-text">Processing Active</div>
+              <div class="status-sub">Please do not insert another item yet</div>
+            </div>
+          </div>
+
+          <div class="coin-preview">
+            <p class="preview-label">Estimated Reward</p>
+            <div class="coin-amount">+5</div>
+            <p class="coin-label">Coins pending confirmation</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="steps-section">
+        <div class="steps-header">
+          <h3>Machine Activity</h3>
+          <div class="steps-progress" aria-hidden="true">
+            <span class="progress-dot active"></span>
+            <span class="progress-dot active"></span>
+            <span class="progress-dot active"></span>
+            <span class="progress-dot active"></span>
+            <span class="progress-dot"></span>
+          </div>
+        </div>
+
+        <div class="hero-panel" style="text-align:center;">
+          <div class="processing-animation">
+            <div class="processing-ring"></div>
+            <div class="processing-ring"></div>
+            <div class="processing-ring"></div>
+          </div>
+          <h3>Shredding in progress...</h3>
+          <p class="tagline">Analyzing weight and recyclable type</p>
+        </div>
+      </section>
+
+      <section class="action-section">
+        <a href="index.html" class="btn btn-secondary btn-large">Cancel</a>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
